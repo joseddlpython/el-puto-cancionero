@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 600" role="img" aria-label="Músicos boricuas frente a una casita de madera al atardecer">
+  <!-- EDITABLE HERO. Change colors in the fill/stroke attributes, and words in the <text> elements. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8c4b"/>
+      <stop offset="0.6" stop-color="#f2603e"/>
+      <stop offset="1" stop-color="#e8483f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect id="sky-bg" width="1090" height="600" fill="url(#sky)"/>
+
+  <!-- Title and subtitle -->
+  <g id="title">
+    <text x="545" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="66" fill="#3b0d14">Gran Cancionero Navideño</text>
+    <text x="545" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#3b0d14">Navidad boricua, en letra grande,</text>
+    <text x="545" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#3b0d14">pa' cantar en la parranda.</text>
+  </g>
+
+  <!-- Sun -->
+  <circle id="sun" cx="656" cy="330" r="92" fill="#ffd33d"/>
+
+  <!-- Hills, back to front -->
+  <path id="hill-purple" d="M0 470 Q 300 400 600 440 Q 900 470 1090 420 L1090 600 L0 600 Z" fill="#6d2347"/>
+  <path id="hill-red" d="M0 500 Q 330 380 656 410 Q 900 430 1090 470 L1090 600 L0 600 Z" fill="#b8323d"/>
+  <path id="hill-green" d="M0 520 Q 400 470 800 500 Q 1000 515 1090 490 L1090 600 L0 600 Z" fill="#1d5e47"/>
+  <path id="ground" d="M0 570 Q 500 540 1090 575 L1090 600 L0 600 Z" fill="#0c3b2e"/>
+
+  <!-- Palm trees -->
+  <g id="palm-left">
+    <path d="M160 590 Q 150 430 170 300" stroke="#0b2e24" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <g fill="#14694f">
+      <path d="M170 300 Q 100 230 30 250 Q 110 260 170 300 Z"/>
+      <path d="M170 300 Q 140 220 90 190 Q 130 240 170 300 Z"/>
+      <path d="M170 300 Q 230 230 280 240 Q 220 270 170 300 Z"/>
+      <path d="M170 300 Q 230 280 270 320 Q 220 300 170 300 Z"/>
+      <path d="M170 300 Q 110 320 60 330 Q 120 310 170 300 Z"/>
+    </g>
+  </g>
+  <g id="palm-edge">
+    <path d="M12 600 Q 8 520 18 450" stroke="#0b2e24" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <g fill="#14694f">
+      <path d="M18 450 Q -20 400 -30 420 Q 0 420 18 450 Z"/>
+      <path d="M18 450 Q 40 390 80 400 Q 40 420 18 450 Z"/>
+    </g>
+  </g>
+  <g id="palm-right">
+    <path d="M940 590 Q 955 450 940 360" stroke="#0b2e24" stroke-width="18" fill="none" stroke-linecap="round"/>
+    <g fill="#14694f">
+      <path d="M940 360 Q 860 300 800 330 Q 870 320 940 360 Z"/>
+      <path d="M940 360 Q 960 280 1030 260 Q 980 300 940 360 Z"/>
+      <path d="M940 360 Q 1010 320 1085 350 Q 1010 340 940 360 Z"/>
+      <path d="M940 360 Q 900 280 850 260 Q 900 310 940 360 Z"/>
+      <path d="M940 360 Q 1000 390 1080 410 Q 1000 380 940 360 Z"/>
+    </g>
+  </g>
+
+  <!-- House on stilts -->
+  <g id="house">
+    <path d="M555 432 L610 352 L790 352 L832 432 Z" fill="#7f1d2e"/>
+    <path d="M610 352 L790 352 L800 372 L600 372 Z" fill="#b03a4a"/>
+    <path id="lights" d="M556 436 Q 600 448 640 438 Q 700 452 760 436 Q 790 446 812 430" stroke="#2b1b1b" stroke-width="2" fill="none"/>
+    <g fill="#ffe27a">
+      <circle cx="575" cy="444" r="6"/><circle cx="607" cy="450" r="6"/><circle cx="654" cy="444" r="6"/>
+      <circle cx="688" cy="436" r="6"/><circle cx="720" cy="444" r="6"/><circle cx="753" cy="436" r="6"/><circle cx="786" cy="444" r="6"/>
+    </g>
+    <rect x="578" y="430" width="218" height="138" fill="#1f8c86"/>
+    <rect x="720" y="430" width="76" height="138" fill="#16706c"/>
+    <rect x="600" y="460" width="50" height="108" fill="#f7e4b0"/>
+    <circle cx="625" cy="480" r="10" fill="#6b2236"/>
+    <rect x="617" y="492" width="16" height="75" fill="#6b2236"/>
+    <rect x="676" y="462" width="56" height="50" fill="#f7e4b0"/>
+    <rect x="700" y="462" width="6" height="50" fill="#8e1f33"/>
+    <rect x="676" y="484" width="56" height="6" fill="#8e1f33"/>
+    <rect x="660" y="566" width="155" height="10" fill="#fbf3e6"/>
+    <rect x="664" y="532" width="142" height="34" fill="none" stroke="#fbf3e6" stroke-width="5"/>
+    <rect x="655" y="576" width="10" height="40" fill="#1a4a3c"/>
+    <rect x="718" y="576" width="10" height="40" fill="#1a4a3c"/>
+    <rect x="780" y="576" width="10" height="40" fill="#1a4a3c"/>
+    <path d="M600 600 L660 566 L668 580 L612 612 Z" fill="#f3d7a7"/>
+  </g>
+
+  <!-- Musicians -->
+  <g id="musicians">
+    <!-- Left: yellow shirt, maracas -->
+    <g id="musician-1">
+      <ellipse cx="318" cy="488" rx="36" ry="10" fill="#f7d88a"/>
+      <ellipse cx="318" cy="478" rx="18" ry="12" fill="#f7d88a"/>
+      <circle cx="318" cy="505" r="16" fill="#8a4a2b"/>
+      <path d="M300 525 L338 525 L342 580 L300 580 Z" fill="#f5d43c"/>
+      <rect x="300" y="580" width="12" height="70" fill="#2f1a33"/>
+      <rect x="322" y="580" width="12" height="70" fill="#2f1a33"/>
+      <line x1="340" y1="540" x2="357" y2="498" stroke="#8a4a2b" stroke-width="9" stroke-linecap="round"/>
+      <circle cx="357" cy="490" r="10" fill="#e0432f"/>
+      <circle cx="300" cy="585" r="8" fill="#e0432f"/>
+    </g>
+    <!-- Second: teal shirt, cuatro -->
+    <g id="musician-2">
+      <ellipse cx="392" cy="500" rx="36" ry="10" fill="#f7d88a"/>
+      <ellipse cx="392" cy="490" rx="18" ry="12" fill="#f7d88a"/>
+      <circle cx="392" cy="516" r="16" fill="#7a3f22"/>
+      <path d="M375 534 L410 534 L414 588 L372 588 Z" fill="#2aa198"/>
+      <rect x="372" y="588" width="12" height="70" fill="#f4efe2"/>
+      <rect x="394" y="588" width="12" height="70" fill="#f4efe2"/>
+      <ellipse cx="390" cy="570" rx="24" ry="30" fill="#e8842b"/>
+      <line x1="400" y1="556" x2="440" y2="528" stroke="#7a4a22" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- Center: pink dress, drum -->
+    <g id="musician-3">
+      <path d="M450 505 Q 468 470 486 505 L486 530 L450 530 Z" fill="#2b1420"/>
+      <circle cx="468" cy="510" r="17" fill="#7c4128"/>
+      <path d="M440 530 L498 530 L512 640 L428 640 Z" fill="#e0306d"/>
+      <circle cx="468" cy="580" r="30" fill="#fff3e0" stroke="#8e1f33" stroke-width="8"/>
+    </g>
+    <!-- Right: white shirt, güiro -->
+    <g id="musician-4">
+      <ellipse cx="536" cy="500" rx="36" ry="10" fill="#f7d88a"/>
+      <ellipse cx="536" cy="490" rx="18" ry="12" fill="#f7d88a"/>
+      <circle cx="536" cy="516" r="16" fill="#7a3f22"/>
+      <path d="M518 534 L554 534 L558 600 L516 600 Z" fill="#fbf3e6"/>
+      <rect x="518" y="600" width="12" height="62" fill="#2b1a2e"/>
+      <rect x="540" y="600" width="12" height="62" fill="#2b1a2e"/>
+      <ellipse cx="560" cy="575" rx="12" ry="24" fill="#d9a441" transform="rotate(-12 560 575)"/>
+    </g>
+  </g>
+</svg>
