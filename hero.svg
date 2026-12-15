@@ -13,9 +13,9 @@
 
   <!-- Title and subtitle -->
   <g id="title">
-    <text x="545" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="66" fill="#3b0d14">Gran Cancionero Navideño</text>
+    <text x="545" y="112" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="66" fill="#3b0d14">El Puto Cancionero de Jose</text>
     <text x="545" y="160" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#3b0d14">Navidad boricua, en letra grande,</text>
-    <text x="545" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#3b0d14">pa' cantar en la parranda.</text>
+    <text x="545" y="192" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" fill="#3b0d14">pa' joder en la parranda.</text>
   </g>
 
   <!-- Sun -->
